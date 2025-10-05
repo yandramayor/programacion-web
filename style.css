@@ -1,0 +1,22 @@
+body {
+  background-color: #f6efe6;
+  color: #3d2e1f;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1,
+h2 {
+  color: #b48a2c;
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  color: #b48a2c;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
