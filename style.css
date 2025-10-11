@@ -1,15 +1,14 @@
-body {
-  background-color: #f6efe6;
-  color: #3d2e1f;
-  font-family: Georgia, serif;
-  line-height: 1.6;
+* {
+  box-sizing: border-box;
   margin: 0;
+  padding: 0;
 }
 
-h1,
-h2 {
-  color: #b48a2c;
-  font-family: 'Playfair Display', serif;
+body {
+  font-family: 'Source Serif 4', serif;
+  background-color: #f6efe6;
+  color: #3d2e1f;
+  line-height: 1.6;
 }
 
 a {
@@ -19,4 +18,58 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+.contenedor-principal {
+  width: 92%;
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.encabezado {
+  background: #f0e2d0;
+  border-bottom: 1px solid #d7c4a3;
+  position: sticky;
+  top: 0;
+}
+
+.encabezado-interno {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+}
+
+.nombre-empresa {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: #7a5a2d;
+}
+
+.menu-navegacion {
+  display: flex;
+  gap: 14px;
+  font-size: 0.95rem;
+}
+
+.seccion-principal {
+  text-align: center;
+  padding: 100px 0;
+  background-image: linear-gradient(rgba(246, 239, 230, 0.85), rgba(216, 191, 155, 0.75)),
+    url('imagenes/fondo-superior.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.seccion-contenido {
+  padding: 60px 0;
+}
+
+.pie-pagina {
+  background: #f0e2d0;
+  border-top: 1px solid #d7c4a3;
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
 }

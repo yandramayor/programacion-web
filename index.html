@@ -5,37 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tienda de velas cute :)</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Serif+4:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header>
-      <h1>Tienda de velas</h1>
-      <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#experiencia">Experiencia</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+    <header class="encabezado">
+      <div class="contenedor-principal encabezado-interno">
+        <h1 class="nombre-empresa">Tienda de velas cute</h1>
+        <nav class="menu-navegacion">
+          <a href="#inicio">Inicio</a>
+          <a href="#catalogo">Catálogo</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
     </header>
 
     <main id="inicio">
-      <section id="catalogo">
+      <section class="seccion-principal">
+        <div class="contenedor-principal">
+          <h2>Velas que iluminan y perfuman tu casa</h2>
+          <p>Hechas a mano con aromas suaves y frascos reutilizables</p>
+        </div>
+      </section>
+
+      <section id="catalogo" class="contenedor-principal seccion-contenido">
         <h2>Nuestras velas</h2>
-        <p>Velas artesanales hechas con amor y aromas suaves</p>
+        <p>Acá pronto se va a ver el catálogo completo</p>
       </section>
 
-      <section id="experiencia">
+      <section id="experiencia" class="contenedor-principal seccion-contenido">
         <h2>Por qué elegirnos</h2>
-        <p>Creamos velas pensadas para relajar y ambientar tu casa</p>
-      </section>
-
-      <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Podés escribirnos a info@tiendadevelascute.com o por Instagram</p>
+        <p>Queremos que cada vela sea parte de un momento lindo</p>
       </section>
     </main>
 
-    <footer>
-      <p>2025 Tienda de velas cute — hecho con cariño</p>
+    <footer class="pie-pagina">
+      <div class="contenedor-principal pie-interno">
+        <p>2025 Tienda de velas cute — hecho con cariño</p>
+      </div>
     </footer>
   </body>
 </html>
