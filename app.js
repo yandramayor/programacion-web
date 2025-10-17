@@ -75,6 +75,8 @@ function agregarAlCarrito(idProducto) {
 function actualizarContador() {
   const carrito = obtenerCarrito();
   const total = carrito.reduce((acc, p) => acc + p.cantidad, 0);
+  const contador = document.getElementById('contador-carrito');
+  if (contador) contador.textContent = `(${total})`;
   console.log(`Carrito actualizado (${total} productos)`);
 }
 
