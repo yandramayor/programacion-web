@@ -3,28 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pedido | Tienda de velas cute :)</title>
+    <title>Resumen de compra - Luz & Aroma</title>
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
     <header class="encabezado">
       <div class="contenedor-principal encabezado-interno">
-        <h1 class="nombre-empresa">Tienda de velas cute</h1>
+        <a class="nombre-empresa" href="../index.html">Luz & Aroma</a>
         <nav class="menu-navegacion">
-          <a href="../index.html">Inicio</a>
-          <a href="cart.html">Carrito</a>
+          <a href="../index.html#inicio">Inicio</a>
+          <a href="../index.html#catalogo">Catálogo</a>
+          <a href="../index.html#experiencia">Experiencia</a>
+          <a href="pedido.html" aria-current="page">Pedido</a>
+          <a class="boton-carrito" href="cart.html"
+            >Carrito <span id="contador-carrito" class="numero-carrito">0</span></a
+          >
         </nav>
       </div>
     </header>
 
-    <main class="contenedor-principal seccion-contenido">
-      <h2>Pedido confirmado</h2>
-      <div id="resumen-pedido"></div>
+    <main class="seccion-contenido contenedor-principal">
+      <h1>Resumen de compra</h1>
+      <p class="texto-seccion">Acá podés ver el último pedido que guardaste desde el carrito.</p>
+      <div id="pedido-vacio" class="info-card note-text" hidden>
+        No encontramos pedidos guardados todavía. Volvé al
+        <a href="../index.html#catalogo">catálogo</a> para armar uno.
+      </div>
+      <div id="detalles-pedido" class="info-card" hidden></div>
     </main>
 
     <footer class="pie-pagina">
       <div class="contenedor-principal pie-interno">
-        <p>2025 Tienda de velas cute — hecho con cariño</p>
+        <div class="contacto-pie">
+          <span
+            ><span class="icono icono-mail" aria-hidden="true"></span
+            ><a href="mailto:ymayorwong@itba.edu.ar">ymayorwong@itba.edu.ar</a></span
+          >
+          <span
+            ><span class="icono icono-telefono" aria-hidden="true"></span
+            ><a href="tel:+5491112345678">+54 9 11 1234-5678</a></span
+          >
+        </div>
+        <p class="texto-pie">© 2025 Luz & Aroma · Hecho con ❤️ en el ITBA</p>
       </div>
     </footer>
 

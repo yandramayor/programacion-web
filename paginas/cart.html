@@ -3,45 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carrito | Tienda de velas cute :)</title>
+    <title>Tu carrito - Luz & Aroma</title>
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
     <header class="encabezado">
       <div class="contenedor-principal encabezado-interno">
-        <h1 class="nombre-empresa">Tienda de velas cute</h1>
+        <a class="nombre-empresa" href="../index.html">Luz & Aroma</a>
         <nav class="menu-navegacion">
-          <a href="../index.html">Inicio</a>
+          <a href="../index.html#inicio">Inicio</a>
           <a href="../index.html#catalogo">Catálogo</a>
+          <a href="../index.html#experiencia">Experiencia</a>
           <a href="pedido.html">Pedido</a>
+          <a class="boton-carrito" href="cart.html" aria-current="page"
+            >Carrito <span id="contador-carrito" class="numero-carrito">0</span></a
+          >
         </nav>
       </div>
     </header>
 
-    <main class="contenedor-principal seccion-contenido">
-      <h2>Tu carrito</h2>
-      <table id="tabla-carrito" class="tabla-carrito">
-        <thead>
-          <tr>
-            <th>Producto</th>
-            <th>Precio</th>
-            <th>Cantidad</th>
-            <th>Total</th>
-            <th></th>
-          </tr>
-        </thead>
-        <tbody></tbody>
-      </table>
-
-      <div class="acciones-carrito">
-        <p id="total-carrito"></p>
-        <button class="boton-principal" onclick="finalizarCompra()">Finalizar compra</button>
+    <main class="seccion-contenido contenedor-principal">
+      <h1>Carrito</h1>
+      <p class="texto-seccion">Acá podés editar cantidades o sacar lo que no quieras.</p>
+      <div id="carrito-vacio" class="info-card note-text">
+        Todavía no agregaste productos. Volvé al <a href="../index.html#catalogo">catálogo</a>.
+      </div>
+      <div id="tabla-carrito" class="cart-box" hidden>
+        <div class="cart-head">
+          <span>Producto</span>
+          <span>Precio</span>
+          <span>Cantidad</span>
+          <span>Subtotal</span>
+          <span>Acciones</span>
+        </div>
+        <div id="filas-carrito"></div>
+        <div class="cart-total">
+          <strong>Total:</strong>
+          <span id="total-carrito">$0</span>
+        </div>
+        <button id="boton-finalizar" class="boton-principal">Finalizar compra</button>
       </div>
     </main>
 
     <footer class="pie-pagina">
       <div class="contenedor-principal pie-interno">
-        <p>2025 Tienda de velas cute — hecho con cariño</p>
+        <div class="contacto-pie">
+          <span
+            ><span class="icono icono-mail" aria-hidden="true"></span
+            ><a href="mailto:ymayorwong@itba.edu.ar">ymayorwong@itba.edu.ar</a></span
+          >
+          <span
+            ><span class="icono icono-telefono" aria-hidden="true"></span
+            ><a href="tel:+5491112345678">+54 9 11 1234-5678</a></span
+          >
+        </div>
+        <p class="texto-pie">© 2025 Luz & Aroma · Hecho con ❤️ en el ITBA</p>
       </div>
     </footer>
 
